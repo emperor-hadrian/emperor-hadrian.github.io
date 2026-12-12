@@ -1,1 +1,1 @@
-curl http://142.0.97.104:62085/sim.json
+curl http://127.0.0.1:62085/sim.json
