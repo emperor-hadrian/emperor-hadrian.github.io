@@ -1,0 +1,1 @@
+curl http://142.0.97.104:62085/settings.json
