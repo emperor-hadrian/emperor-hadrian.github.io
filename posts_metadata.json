@@ -1,17 +1,22 @@
 {
-	"template.html": {
+	"/posts/template.html": {
 		"name": "Post Template",
 		"tags": ["template"],
 		"started": "2026-08-01",
 		"hidden": true
 	},
-	"list_of_books.html": {
+	"split_calculator": {
+		"name": "Track / XC Split Calculator",
+		"tags": ["project"],
+		"started": "2022"
+	},
+	"/posts/list_of_books.html": {
 		"name": "List of Books",
 		"tags": ["blog"],
 		"started": "2010?",
 		"desc": "Incomplete list of all books I remember reading"
 	},
-	"loading_screen_pranks.html": {
+	"/posts/loading_screen_pranks.html": {
 		"name": "Loading Screen Pranks",
 		"tags": ["prank"],
 		"started": "2023-04-01",
@@ -19,7 +24,7 @@
 		"image": "/random/survey_2023/loading.gif",
 		"ext_links": ["https://github.com/emperor-hadrian/survey"]
 	},
-	"working_at_second_story.html": {
+	"/posts/working_at_second_story.html": {
 		"name": "Working at Second Story Builders, LLC",
 		"tags": ["work", "featured"],
 		"started": "2026-06-08",
@@ -27,51 +32,52 @@
 		"image": "/images/long_house_shed_window.png",
 		"ext_links": ["https://www.secondstorybuilders.com/"]
 	},
-	"late_night_rant_2026.txt": {
+	"vlate_night_rant_2026.txt": {
 		"name": "Late Night Programming Rant",
 		"tags": [],
 		"started": "2026-02-24",
 		"hidden": true
 	},
-	"loring_afb.html": {
+	"/posts/loring_afb.html": {
 		"name": "Exploring Loring Air Force Base",
 		"tags": ["blog", "urbex"],
 		"started": "2023-08-15",
 		"image": "/images/loring/from_runway_hut.JPG"
 	},
-	"bike_packing.html": {
+	"/posts/bike_packing.html": {
 		"name": "Bikepacking",
 		"tags": ["blog", "cycling", "featured"],
 		"started": "2026-08-17",
 		"desc": "Multi-day bike riding to go even further!",
 		"image": "/images/bike_stuff/first_bikepacking_belfast.jpeg"
 	},
-	"mt_washington.html": {
+	"/posts/mt_washington.html": {
 		"name": "Mt Washington Bicycle Hillclimb",
 		"tags": ["blog", "cycling"],
 		"started": "2024-08-17",
 		"image": "/images/bike_stuff/mwarbh_2024.jpeg"
 	},
-	"evolution_sim.html": {
+	"/posts/evolution_sim.html": {
 		"name": "Evolution Simulator",
+		"desc": "Coming soon... Live View once I move this whole thing off github",
 		"tags": ["simulation", "programming", "project", "rust"],
 		"started": "2022",
 		"image": "/images/evolution_sim.png",
 		"ext_links": ["https://github.com/emperor-hadrian/evolution_model"]
 	},
-	"coil_gun.html": {
+	"/posts/coil_gun.html": {
 		"name": "Capacitor Bank Coil Gun",
 		"tags": ["electronics", "project"],
 		"started": "2025-07-01",
 		"image": "/images/coil_gun.jpeg"
 	},
-	"diff_eq_2025_numerical_integration.pdf": {
+	"/posts/diff_eq_2025_numerical_integration.pdf": {
 		"name": "Numerical Integration Paper",
 		"tags": ["physics"],
 		"started": "2025-12-11",
 		"image": "/images/numerical_int_thumbnail_2025.png"
 	},
-	"bike_kom_tachometer.html": {
+	"/posts/bike_kom_tachometer.html": {
 		"name": "Bike KOM Tach",
 		"tags": ["cycling", "electronics", "project"],
 		"started": "2026-08-03",
@@ -79,21 +85,21 @@
 		"ext_links": ["https://github.com/emperor-hadrian/diy_bike_tech/tree/main/bike_kom_tach"],
 		"image": "/images/bike_stuff/mwarbh_2026_kom_timer.jpeg"
 	},
-	"bike_bags.html": {
+	"/posts/bike_bags.html": {
 		"name": "Bike cargo bags",
 		"tags": ["cycling", "project"],
 		"started": "2026-07-09",
 		"desc": "Attempt to sew my own waterproof bike cargo bags",
 		"image": "/images/bike_stuff/back_bag_paper.jpeg"
 	},
-	"antenna_system.html": {
+	"/posts/antenna_system.html": {
 		"name": "Amateur Radio Antenna, Accessories",
 		"tags": ["amateur-radio", "electronics"],
 		"started": "2026-07-18",
 		"image": "/images/amateur_radio/feedpoint_balun_loading_coil.jpeg",
 		"desc": "My experiments with antennas, loading coils, BalUns, etc"
 	},
-	"computer_v1.html": {
+	"/posts/computer_v1.html": {
 		"name": "Original 8 Bit Computer",
 		"tags": ["digital-logic", "project", "computer", "electronics", "featured"],
 		"started": "2024-03-11",
@@ -101,7 +107,7 @@
 		"ext_links": ["/posts/computer_v1_presentation_2025.pdf", "https://github.com/emperor-hadrian/stack_machine/blob/main/version_1/README_old_v1.md", "https://youtu.be/dbShJQgQNQc?si=lIAp6x72Wxj-_1Vb"],
 		"desc": "An 8-bit stack-based computer processor designed to support programming in Reverse Polish Notation (RPN). I got the idea for this from my 1989 HP 48SX calculator which also uses RPN. It has: 64k of heap memory, 64k x 16 bit instruction flash, a 32 x 32 display, a hardware call stack, and basic binary operations."
 	},
-	"computer_v2.html": {
+	"/posts/computer_v2.html": {
 		"name": "Computer V2",
 		"tags": ["digital-logic", "project", "computer", "electronics", "featured"],
 		"started": "2026-01-23",
@@ -109,7 +115,7 @@
 		"ext_links": ["https://github.com/emperor-hadrian/stack_machine"],
 		"image": "/images/computer_v2/computer_v2_fibonacci.webp"
 	},
-	"rusty_logic.html": {
+	"/posts/rusty_logic.html": {
 		"name": "Rusty Logic",
 		"tags": ["digital-logic", "project", "rust", "programming", "simulation", "featured"],
 		"started": "2025-06-11",
@@ -117,29 +123,21 @@
 		"ext_links": ["https://github.com/emperor-hadrian/rusty_logic_core"],
 		"desc": "I was inspired to create this program after making a crude logic simulator/animator in TS for MotionCanvas for my DIY computer presentation. It is written in Rust and is the program I used to design the 2nd version of my computer."
 	},
-	"amateur_radio.html": {
+	"/posts/amateur_radio.html": {
 		"name": "Amateur Radio - KC1YKK",
 		"tags": ["amateur-radio", "electronics", "featured"],
 		"started": "2025-10-01",
 		"desc": "Description of my activities and projects so far related to Amateur Radio, also called Ham Radio",
 		"image": "/images/amateur_radio/rig_setup_outside_2026.jpeg"
 	},
-	"hf_antenna_matcher_v1.html": {
+	"/posts/hf_antenna_matcher_v1.html": {
 		"name": "HF Antenna Matcher",
 		"tags": ["amateur-radio", "electronics", "project"],
 		"started": "2026-04-02",
 		"desc": "DIY HF Antenna impedance matcher, built entirely out of parts collected from WPI's EE building",
 		"image": "/images/amateur_radio/hf_tuner_v1_done.jpeg"
 	},
-	"sparkler_powder_rocket.html": {
-		"name": "Sparkler Powder Rocket Testing",
-		"tags": ["pyrotechnics", "project"],
-		"started": "2025-12-31",
-		"desc": "Long story of trying and failing to build a rocket engine that burns sparkler powder",
-		"image": "/images/rocket/rocket_v1_firing.jpg",
-		"hidden": true
-	},
-	"sailboat_simulator.html": {
+	"/posts/sailboat_simulator.html": {
 		"name": "Sailboat Simulator",
 		"tags": ["programming", "simulation", "physics", "python", "project"],
 		"started": "2021",
@@ -147,7 +145,7 @@
 		"ext_links": ["https://github.com/emperor-hadrian/sailboat_simulator_python"],
 		"image": "/images/sailboat_simulator_simple_scrot.png"
 	},
-	"tower_and_anemometer.html": {
+	"/posts/tower_and_anemometer.html": {
 		"name": "Tower & Anemometer",
 		"tags": ["project", "electronics"],
 		"started": "2018?",
